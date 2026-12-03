@@ -24,5 +24,5 @@ python stacked_ensemble_xai_pipeline.py
 
 ## Author
 **Bilikis Bukola Kadir-Ibrahim**  
-MSc Computer Science (Al-Hikmah University, Ilorin) | MSc & BSc Mathematics (University of Ilorin)  
+MSc Computer Science (Al-Hikmah University, Ilorin) | BSc Mathematics (University of Ilorin)  
 Email: bilikiskadir@gmail.com
